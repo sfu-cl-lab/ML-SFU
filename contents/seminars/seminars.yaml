@@ -13,7 +13,12 @@
   location: TASC1 9204 12:00pm
   speaker: "Danica Sutherland"
   speakerUrl: "https://www.cs.ubc.ca/people/danica-sutherland"
+  speakerInfo: "Associate Professor at UBC, Computer Science"
   speakerPhoto: "danica_sutherland.jpg"
+  html: true
+  title: "Understanding Generalization Requires Universal Induction"
+  abstract: "This talk will cover a recent “philosophical” paper (<a href=\"https://arxiv.org/abs/2609.34458\" target=\"_blank\">arXiv:2609.34458</a>) in the NeurIPS position paper track. Although it is about deep foundational questions around learning theory, I think the topic is accessible and – I hope – interesting to anyone with general machine learning knowledge; I’ll present it in a math-light way.<br><br>No Free Lunch theorems are treated somewhat mystically by machine learning people, and then mostly ignored. This paper points out (following Wolper 2023) that the meta-no free lunch theorem is perhaps even more upsetting to the foundations of why machine learning works than standard presentations of no free lunch. We argue that while classical learning theory cannot address this, algorithmic learning theory can (sort of) – and, moreover, it (sort of) justifies why deep learning and especially modern LLMs can work so well (sort of)."
+  bio: "Danica Sutherland is an Associate Professor at UBC Computer Science, and a Canada CIFAR AI Chair affiliated with Amii. She works at the boundary of theory and practice in machine learning and statistics. Her work has won best paper awards at ICLR 2025 (with her student Yi Ren) and at ACM FAccT 2023 (with collaborators from Queer in AI)."
 
 - date: "2026-11-27"
   location: TASC1 9204 12:00pm
